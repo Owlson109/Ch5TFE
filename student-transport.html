@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123530">
+<title>Unit 5 Practice Paper | CMA Choi Cheung Kok Secondary School</title>
+<style>:root{color-scheme:light;--bg:#eef3f0;--paper:#fff;--ink:#152b28;--muted:#506662;--edge:#c8d8d1;--green:#086b57;--deep:#063d33;--mint:#daefdf;--warm:#f7e6ba;--danger:#862d21;--round:21px;--shadow:0 13px 32px #102e2615;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.54}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a96024;outline-offset:3px}
+.wrap{width:min(100%,1200px);padding-inline:clamp(12px,3.5vw,32px);margin-inline:auto}
+.top{background:#f8fbf8;border-bottom:1px solid #d0ddd7}
+.top-inner{display:flex;justify-content:space-between;gap:8px 20px;align-items:center;padding-block:11px;min-height:65px;flex-wrap:wrap}
+.school{display:flex;gap:10px;align-items:center;max-width:100%;font-size:.9rem;font-weight:770;line-height:1.3;overflow-wrap:anywhere}
+.crest{display:grid;place-items:center;flex:0 0 37px;height:37px;border-radius:12px;background:#d5eddf;color:var(--deep)}
+.top-pill{color:var(--muted);font-size:.8rem;font-weight:700}
+.hero{overflow:hidden;position:relative;isolation:isolate;margin:23px 0 16px;display:flex;align-items:center;padding:clamp(20px,5vw,52px);background:radial-gradient(ellipse at 93% 10%,#327c62,transparent 55%),linear-gradient(105deg,#163735,#124e42);border-radius:var(--round);color:white;box-shadow:var(--shadow)}
+.hero-copy{position:relative;z-index:1}
+.eyebrow,.kicker{color:#c1efd1;font-weight:800;letter-spacing:.11em;font-size:.8rem;margin:0 0 9px}
+.kicker{color:var(--green);margin:0}
+h1,h2,h3,p,label{overflow-wrap:anywhere}
+h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.04;margin:0;font-weight:810;letter-spacing:-.04em}
+h2{font-size:clamp(1.28rem,3.7vw,1.84rem);line-height:1.36;margin:8px 0 12px}
+h3{font-size:1.1rem;margin:.75rem 0 .4rem}
+.intro{margin:14px 0 12px;color:#f3f9f6}
+.spec{margin:13px 0 0;list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.spec li,.badge{border-radius:999px;display:inline-block;padding:4px 10px;font-size:.8rem;font-weight:750}
+.spec li{background:#d5f0df;color:#164535}
+.hero-art{position:absolute;right:45px;top:50%;transform:translateY(-50%);display:grid;place-items:center;border:1px solid #f1f9e877;border-radius:50%;color:#d6f7e080;font:790 clamp(4.4rem,10vw,7rem)/1 ui-monospace,monospace;aspect-ratio:1;width:clamp(120px,25vw,255px);letter-spacing:-.08em}
+.hero-art::before,.hero-art::after{content:"";position:absolute;inset:12px;border-radius:50%;border:1px solid #f1f9e84c}
+.hero-art::after{inset:27px}
+.layout{display:grid;grid-template-columns:minmax(0,265px) minmax(0,1fr);gap:15px;align-items:start}
+.surface{background:var(--paper);border:1px solid var(--edge);border-radius:var(--round);box-shadow:var(--shadow);min-width:0}
+#route{padding:15px}
+#main{padding:clamp(16px,4vw,34px);min-height:415px;scroll-margin-top:10px}
+#main:focus{outline:0}
+.aside-label{font-size:1rem;font-weight:800;margin:0}
+.aside-progress,.muted,.small{color:var(--muted)}
+.aside-progress,.small{font-size:.87rem;margin:.3rem 0 .55rem}
+progress{appearance:none;width:100%;height:8px;margin:6px 0 13px;display:block;border:0;border-radius:8px;background:#dee9e2;overflow:hidden}
+progress::-webkit-progress-bar{background:#dee9e2}
+progress::-webkit-progress-value{background:var(--green)}
+progress::-moz-progress-bar{background:var(--green)}
+.primary,.secondary,.jump,.mode,.option{min-height:44px;border:1px solid var(--edge);border-radius:11px;background:#f5f8f6;font-weight:710;text-align:center;padding:8px 12px;line-height:1.38;overflow-wrap:anywhere}
+.primary{background:var(--green);border-color:var(--green);color:#fff}
+.secondary{color:var(--deep)}
+.mode{background:var(--mint);text-align:left;color:var(--deep);padding:7px 9px}
+.routes,.routes-mobile{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.routes-mobile{display:none}
+.current{box-shadow:inset 0 0 0 2px var(--green)}
+.routes .mode:last-child{grid-column:1/-1}
+.quiz-nav{margin-top:7px}
+.quiz-nav summary{color:var(--green);cursor:pointer;font-weight:730;min-height:44px;padding:9px 0}
+.jump-title{margin:7px 0 5px;color:var(--muted);font-size:.82rem;font-weight:750}
+.jump-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.jump{padding:3px;min-width:0;font-size:.87rem}
+.jump.done{background:#e0f0e6;color:#064c3d;border-color:#a3c3b1}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}
+.badge{background:var(--warm);color:#48391d;font-size:.85rem}
+.prompt{font-size:1rem;margin:5px 0 14px}
+.choices{display:grid;gap:8px;margin:13px 0}
+.option{display:grid;grid-template-columns:31px minmax(0,1fr);align-items:center;gap:10px;text-align:left;font-weight:570;padding:9px 11px;min-height:54px}
+.option[aria-pressed=true]{background:#d7f0e3;border-color:var(--green);box-shadow:inset 3px 0 var(--green);font-weight:670}
+.letter{height:31px;display:grid;place-items:center;border:1px solid #b9cfc2;background:white;border-radius:8px;font-weight:800}
+.option[aria-pressed=true] .letter{background:var(--green);border-color:var(--green);color:#fff}
+.part{border:1px solid var(--edge);padding:clamp(10px,2.5vw,15px);border-radius:13px;margin:12px 0;background:#f7faf8}
+.part label,.field label{display:block;font-weight:700;margin-bottom:7px}
+.part .badge{white-space:nowrap;margin-left:4px}
+textarea,input{width:100%;padding:10px 11px;border:1px solid #9eb5a9;border-radius:9px;background:white;font-size:1rem;min-height:44px}
+textarea{resize:vertical;min-height:105px;line-height:1.49}
+.actions{border-top:1px solid var(--edge);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-top:13px;margin-top:19px}
+.actions>:first-child{justify-self:start}
+.actions>:last-child{justify-self:end}
+.actions .primary:only-child{grid-column:2;justify-self:end}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:15px 0}
+.field{min-width:0}
+.field label{font-size:.92rem}
+.field small{display:block;color:var(--muted);margin-top:3px}
+.notice{border-radius:11px;padding:10px 13px;background:#e7f3eb;border:1px solid #b6d4c2;overflow-wrap:anywhere}
+.notice.warn{background:#fff2d7;border-color:#e1bf80;color:#573b16}
+.status-msg{margin:12px 0 0}
+.status-msg:empty{display:none}
+.status-msg.error{color:var(--danger);background:#fff3ed;border:1px solid #e9b9ac;border-radius:10px;padding:9px 11px}
+.figure{max-width:540px;margin:10px 0;padding:9px 7px;border:1px solid var(--edge);border-radius:12px;background:#f5faf7}
+.figure svg{display:block;width:100%;height:auto}
+.figure figcaption{color:var(--muted);font-size:.84rem;margin:3px 6px}
+.check-list{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:7px}
+.check-list li{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border:1px solid var(--edge);border-radius:10px;padding:7px 11px}
+.check-list p{margin:0}
+.receipt{font:780 clamp(1rem,5vw,1.65rem)/1.35 ui-monospace,monospace;color:var(--deep);word-break:break-all;margin:.5rem 0}
+dialog{width:min(450px,calc(100% - 26px));max-width:none;border:1px solid #a0b6aa;box-shadow:var(--shadow);border-radius:16px;padding:clamp(15px,4vw,22px);color:var(--ink);background:#fff}
+dialog::backdrop{background:#0c2c28a0}
+.modal-buttons{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+footer{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;padding:15px 0;color:var(--muted);font-size:.83rem}
+.sr-only,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;z-index:8;top:12px;left:12px;padding:7px 10px;background:#fff;color:var(--ink)}
+@keyframes enter{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:none}}
+.enter{animation:enter .19s ease-out both}
+@media(hover:hover){button:not(:disabled):hover{filter:brightness(.96)}}
+@media(max-width:820px){.layout{grid-template-columns:minmax(0,1fr);gap:10px}.hero{margin:13px 0 10px}.hero-art{right:12px;opacity:.6}.routes,.routes-mobile{grid-template-columns:repeat(5,minmax(0,1fr))}.routes .mode:last-child{grid-column:auto}.mode{text-align:center}.jump-grid{grid-template-columns:repeat(5,minmax(0,1fr))}#route{padding:12px}#main{min-height:0}}
+@media(max-width:475px){.hero-art{right:-45px;opacity:.4}.top-pill{display:none}.school{font-size:.84rem}.hero,.surface{border-radius:15px}.fields{grid-template-columns:minmax(0,1fr);gap:10px}.mode{font-size:.81rem;padding:6px 3px}.actions>*{width:100%}.badge{font-size:.78rem}.option{gap:8px;padding-inline:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.enter{animation:none}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to the current question</a>
+<header class="top"><div class="wrap top-inner">
+ <div class="school"><span class="crest" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 17h6l4-8 5 14 3-6h6"/></svg></span><span>CMA Choi Cheung Kok Secondary School</span></div>
+ <div class="top-pill">ApL · Sports Science</div>
+</div></header>
+<div class="wrap">
+ <section class="hero">
+  <div class="hero-copy"><p class="eyebrow">UNIT 05 &nbsp; / &nbsp; FINAL REVISION</p>
+  <h1>Sports Science<br>Practice Paper</h1>
+  <p class="intro">Try all three parts. Use your own words and show your working.</p>
+  <ul class="spec"><li>90 min suggested</li><li>100 marks</li><li>3 parts</li></ul></div>
+  <div class="hero-art" aria-hidden="true">05</div>
+ </section>
+ <noscript><p class="notice">Turn on JavaScript to answer and submit this paper.</p></noscript>
+ <div class="layout">
+  <aside id="route" class="surface" aria-label="Paper navigation"></aside>
+  <main id="main" class="surface" tabindex="-1"></main>
+ </div>
+ <footer><span>Unit 5 · Sports and Fitness Coaching</span><span>Final revision · Student copy</span></footer>
+</div>
+<dialog id="confirm" aria-labelledby="model-title"><div id="modal"></div></dialog>
+<div id="live" class="sr-only" aria-live="polite" role="status"></div>
+<script>const PAPER={"version":"TCK-U5-PM-R1","items":[{"id":"A1","q":"Two bones meet at a joint. Which tissue covers these ends and helps them move smoothly?","o":["Ligament","Articular cartilage","Tendon","Bone marrow"]},{"id":"A2","q":"On a model, Lee has to attach the forearm bones to the upper arm. Which pair belongs in the forearm?","o":["Tibia and fibula","Femur and tibia","Radius and ulna","Humerus and scapula"]},{"id":"A3","q":"A table-tennis player turns her chest to the left without leaning. Which plane best describes this trunk movement?","o":["Transverse plane","Sagittal plane","Frontal plane","No plane because her feet stay still"]},{"id":"A4","q":"Ben holds a shopping bag still with his elbow bent. His elbow flexors are working, but the joint angle stays the same. What is the main type of contraction?","o":["Concentric","Eccentric","Passive stretch","Isometric"]},{"id":"A5","q":"To push a door open, Nina straightens her elbow against resistance. Which muscle is the main elbow extensor?","o":["Biceps brachii","Triceps brachii","Middle deltoid","Wrist flexors"]},{"id":"A6","q":"During a balance drill, information about the position of the ankle travels from the ankle towards the spinal cord. Which nerve pathway carries that information?","o":["A motor pathway from brain to muscle","A motor pathway from spinal cord to muscle","A sensory pathway from the body to the central nervous system","An endocrine pathway from muscle to blood"]},{"id":"A7","q":"Jo starts a set with a very powerful jump. Why is it useful to rebuild ATP quickly during that jump?","o":["It removes the need for muscles to contract","It stores extra oxygen in the bones","It turns body mass into speed directly","ATP is used immediately when muscles contract"]},{"id":"A8","q":"A cyclist stays at an easy pace for a long ride. Which statement about fuel use is best?","o":["Both carbohydrate and fat can contribute","Fat can only be used after the ride","Only protein can fuel an easy ride","A steady pace means no fuel is needed"]},{"id":"A9","q":"A coach needs to compare how well an athlete repeats the same short effort. Which record gives the most useful information?","o":["Only the athlete’s name and age","The total time in the gym, including changing clothes","The time or power for each effort and the rest between efforts","Only the highest power of the whole session"]},{"id":"A10","q":"A class changes from rowing to cycling. The practice still lasts 25 minutes at the same planned effort, twice a week. Which FITT part has changed?","o":["Type","Time","Frequency","Intensity"]},{"id":"A11","q":"The coach’s goal is to improve safe landing technique. Which practice best matches that goal?","o":["Only seated arm exercises","A long slow run with no landings to practise","Watching different sports without trying any movements","Short landing drills with feedback on foot position"]},{"id":"A12","q":"Two classmates perform the same drill for the same time. One can talk easily; the other can only say a few words. What is the best conclusion?","o":["The second student must be using a different exercise type","The same external drill can feel harder for one student","They must have the same relative intensity","Session time alone tells us how hard each student is working"]},{"id":"A13","q":"A player catches a ball while standing on a firm floor. Which change usually makes it easier to stay balanced when pushed gently from the side?","o":["Putting the feet closer together","Standing on tiptoe","Placing the feet farther apart from side to side","Keeping only one foot on the floor"]},{"id":"A14","q":"You pull on a door at right angles to it. At which spot will the same force create the greatest turning effect?","o":["Near the edge farthest from the hinge","Very close to the hinge","Halfway between the hinge and the far edge","The turning effect is the same at all spots"]},{"id":"A15","q":"Which observation is an acute response to a single session?","o":["A runner’s resting pulse is lower after eight weeks","The same ride feels easier after a training programme","An athlete improves jumping height over the term","Breathing becomes faster within minutes of a warm-up"]},{"id":"A16","q":"For this question, use 4 kcal per gram of carbohydrate. A snack contains 18 g of carbohydrate. How much energy comes from carbohydrate?","o":["22 kcal","72 kcal","180 kcal","4.5 kcal"]},{"id":"A17","q":"A student uses the same bowl for breakfast each day. Which change is most likely to add fibre?","o":["Replace whole fruit with a clear sugary drink","Add cooking oil to plain rice","Add oats and whole fruit to plain yoghurt","Replace oats with an egg and no fruit"]},{"id":"A18","q":"What is one reason an athlete needs iron even though iron itself provides no calories?","o":["Iron is needed in haemoglobin, which helps carry oxygen","Iron is the main fuel for sprinting","Iron directly supplies 9 kcal per gram","Iron replaces all fluid lost in sweat"]},{"id":"A19","q":"After a long match, a player chooses a drink to go with food. Which label best matches a drink that provides both carbohydrate and an electrolyte?","o":["Water only: 0 g carbohydrate; 0 mg sodium","Sports drink: 12 g carbohydrate; 110 mg sodium per serving","Unsweetened tea: 0 g carbohydrate; 2 mg sodium","Sugar solution: 12 g carbohydrate; 0 mg sodium"]},{"id":"A20","q":"An athlete plans to try a food for the first time. Which is the better plan before a match?","o":["Try the largest possible serving just before the start","Copy another athlete’s choice without checking tolerance","Skip all fluids in order to test only the food","Try a small serving in a normal practice first"]},{"id":"B1","title":"Joint movements","intro":"Ali is preparing for a throw. Keep both movements simple. Watch what happens at the joint named in each question.","parts":[{"id":"B1a","m":4,"q":"Ali moves a straight arm forward and up from his side, without moving it sideways. Name the shoulder movement and the plane. Use the direction of the arm to explain both."},{"id":"B1b","m":4,"q":"Ali then moves the arm straight out to the side, away from his body. Name the shoulder movement and plane. Use the middle line of the body and the direction of the arm to explain."}]},{"id":"B2","title":"Muscles and their connections","intro":"Mina holds a light dumbbell with her elbow bent. After a pause, she slowly lowers it until the elbow is almost straight. Focus on the biceps at the elbow.","parts":[{"id":"B2a","m":4,"q":"Name the main type of biceps contraction during the pause and during the slow lowering. For each stage, explain how its length changes."},{"id":"B2b","m":2,"q":"What tissue normally transfers the pulling force from a muscle to a bone? How is its connection different from that of a ligament?"}]},{"id":"B3","title":"Energy during exercise","intro":"A coach compares two rowing-machine sessions. Session P is 45 seconds at a very hard, near-maximal effort. Session Q is 25 minutes at a steady, comfortable effort.","parts":[{"id":"B3a","m":6,"q":"For each session, name the energy system expected to make the largest contribution in this simplified comparison. Give two reasons for each choice, using information about the effort and the system."},{"id":"B3b","m":2,"q":"A friend says, “During Session P the aerobic system does not work at all.” Correct the claim and explain what “makes the largest contribution” means."},{"id":"B3c","m":2,"q":"Imagine a third session lasting 45 seconds but at a much easier pace than P. Explain one change you would expect in the share of energy from the aerobic system."}]},{"id":"B4","title":"Reading a training record","intro":"Jin repeats the same 10-minute easy cycling test before and after four weeks of training. Bike resistance, pedalling speed and room conditions are the same. The last-minute pulse is 148 beats/min before training and 136 beats/min after training.","parts":[{"id":"B4a","m":4,"q":"Calculate the change in pulse. Explain what it might suggest about Jin’s response to the same effort, and give one other way to check the finding."},{"id":"B4b","m":4,"q":"Jin wants to train harder. Plan A increases several training demands at once. Plan B makes one small change and checks the response first. Which is better for gradual progression? Explain why, and name two things to check before making another increase."}]},{"id":"B5","title":"Forces on a training sled","intro":"The diagram shows the only two horizontal forces on a 10 kg sled. A rope pulls right with 65 N. Friction acts left with 25 N.","diagram":true,"parts":[{"id":"B5a","m":2,"q":"Find the net horizontal force. Give its size and direction."},{"id":"B5b","m":2,"q":"Find the acceleration at that moment. Use net force = mass × acceleration. Show your calculation and unit."}]},{"id":"B6","title":"Comparing food labels","intro":"The packet has two servings. The label lists 5 g of protein and 16 g of carbohydrate per serving.","parts":[{"id":"B6a","m":2,"q":"Nina eats the full packet. How many grams of protein and carbohydrate does she eat? Show your working."},{"id":"B6b","m":2,"q":"For a different snack, Nina wants more fibre. State one detail she should look for on a food label and explain how to make the comparison fair between packs of different sizes."}]},{"id":"C1","title":"Basketball tournament preparation","intro":"The school basketball team has two short games on the same afternoon. The coach wants players to turn quickly, land steadily, and keep good technique late in each game. Practice is after school. On tournament day the team will play in a warmer hall than usual.","parts":[{"id":"C1a","m":6,"q":"The team can practise either (A) easy running only, or (B) short starts, stops and changes of direction with breaks. Choose the better main drill for the coach’s goal. Explain why the movements and the breaks matter. Name one thing the coach can watch to decide when to make the drill harder."},{"id":"C1b","m":4,"q":"One player often lands with both feet almost touching and then falls to one side. Suggest one change to the landing position. Explain how it can improve balance using the base of support and the centre of mass."},{"id":"C1c","m":6,"q":"After school, the players have about one hour before practice. They can choose a familiar banana and toast or an unusually large fried meal. Choose the more practical option. Explain how it helps with fuel and comfort. Give one different snack with a similar purpose."},{"id":"C1d","m":4,"q":"Suggest one practical drinking arrangement for the team between games. Explain two reasons why the amount each player drinks might differ. State one thing the coach could record to improve next time’s plan."}]}],"endpoint":"https://script.google.com/macros/s/AKfycbwaAPa4XDPaV6ro0UizuJDEcTSYzL0L_5OipF0tl1-T5qpH4cyHTEtnIQgfCb1fRnrl/exec"};</script>
+<script>'use strict';
+const {version,items}=PAPER;
+const key='tck-unit5-draft-'+version;
+const $=s=>document.querySelector(s);
+const clean=v=>String(v??'').trim();
+const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const appsScriptBridge=()=>typeof google!=='undefined' && !!(google.script&&google.script.run);
+const directEndpoint=(/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(PAPER.endpoint||'') &&
+ window.location?.origin==='https://owlson109.github.io') ? PAPER.endpoint : '';
+const bridge=()=>!!directEndpoint||appsScriptBridge();
+const covers={name:'Student name',group:'Class / group',studentNo:'Student number',seat:'Seat number (if known)',accessCode:'Class access code'};
+const allKeys=items.flatMap(x=>x.parts?x.parts.map(p=>p.id):[x.id]);
+const CHECK=items.length;
+const fresh=()=>({at:-1,id:'',values:{},receipt:'',earlier:false});
+let draft=fresh();
+let who={name:'',group:'',studentNo:'',seat:'',accessCode:''};
+let canSave=true, busy=false, error='', navOpen=false, dialogAction=null, serial=0;
+try{
+ const v=JSON.parse(localStorage.getItem(key)||'null');
+ if(v&&typeof v==='object'){
+  if(typeof v.at==='number'&&Number.isInteger(v.at)&&v.at>=-1&&v.at<=CHECK) draft.at=v.at;
+  if(typeof v.id==='string'&&/^[0-9a-f]{32}$/.test(v.id))draft.id=v.id;
+  if(typeof v.receipt==='string'&&/^TCK-[0-9a-f]{32}$/i.test(v.receipt))draft.receipt=v.receipt;
+  if(v.earlier===true)draft.earlier=true;
+  if(v.values&&typeof v.values==='object')allKeys.forEach(k=>{if(typeof v.values[k]==='string')draft.values[k]=v.values[k].slice(0,2400);});
+ }
+}catch{canSave=false;}
+function save(){
+ if(!canSave)return;
+ try{localStorage.setItem(key,JSON.stringify(draft));}
+ catch{canSave=false;}
+}
+function id(){
+ if(draft.id)return draft.id;
+ const a=new Uint8Array(16);
+ (window.crypto||window.msCrypto).getRandomValues(a);
+ draft.id=Array.from(a,n=>n.toString(16).padStart(2,'0')).join('');
+ return draft.id;
+}
+const lastSay = text=>{ $('#live').textContent=text; };
+const answered=k=>clean(draft.values[k])!=='';
+const isComplete=item=>(item.parts?item.parts.map(p=>p.id):[item.id]).every(answered);
+const progress=()=>allKeys.filter(answered).length;
+const band=n=>n<20?'A':n<CHECK-1?'B':'C';
+const name=n=>({A:'Multiple choice',B:'Short answer',C:'Case study'})[band(n)];
+const slugs=[['Start',-1],['Part A',0],['Part B',20],['Part C',CHECK-1],['Check',CHECK]];
+function menu(){
+ const n=progress();
+ const active=draft.at<0?-1:draft.at===CHECK?CHECK:draft.at<20?0:draft.at<CHECK-1?20:CHECK-1;
+ const nav=slugs.map(([title,i])=>`<button type="button" class="mode${i===active?' current':''}" data-go="${i}"${i===active?' aria-current="step"':''}${busy?' disabled':''}>${title}</button>`).join('');
+ const jump=(title,indices)=>`<p class="jump-title">${title}</p><div class="jump-grid">${indices.map(i=>{
+    const item=items[i],done=isComplete(item),cur=i===draft.at;
+    return `<button type="button" class="jump${done?' done':''}${cur?' current':''}" data-go="${i}" aria-label="${item.id}: ${done?'answered':'not fully answered'}"${cur?' aria-current="step"':''}${busy?' disabled':''}>${item.id}</button>`;
+  }).join('')}</div>`;
+ const seq=(start,end)=>Array.from({length:end-start},(_,i)=>i+start);
+ $('#route').innerHTML=draft.receipt
+ ? '<p class="aside-label">Submission complete</p><p class="aside-progress">Your teacher can mark this paper now.</p>'
+ : `<p class="aside-label">Your progress</p><p class="aside-progress" id="prog">${n} of ${allKeys.length} answer spaces filled</p><progress max="${allKeys.length}" value="${n}" aria-labelledby="prog"></progress><div class="routes">${nav}</div><details id="nav-details" class="quiz-nav"${navOpen?' open':''}><summary>Jump to a question</summary>${jump('Part A',seq(0,20))}${jump('Part B',seq(20,CHECK-1))}${jump('Part C',[CHECK-1])}</details>`;
+ const details=$('#nav-details');
+ if(details&&details.isConnected)details.addEventListener('toggle',()=>{if(details.isConnected)navOpen=details.open;});
+}
+const button=(title,go,cls='secondary')=>`<button type="button" class="${cls}" data-go="${go}"${busy?' disabled':''}>${title}</button>`;
+function layout(k,title,body,animate){
+ return `<article${animate?' class="enter"':''}>${k?`<p class="kicker">${k}</p>`:''}<h2 id="focus-title" tabindex="-1">${E(title)}</h2>${body}</article>`;
+}
+function form(){
+ const field=(f,attrs='',help='')=>`<div class="field"><label for="${f}">${covers[f]}</label><input id="${f}" data-id="${f}" value="${E(who[f])}" ${attrs}>${help?`<small>${help}</small>`:''}</div>`;
+ return `<p class="prompt">Fill in your details before you submit. The practice paper is in simple English.</p>
+ <div class="notice"><strong>Instructions</strong><br>Part A: 20 multiple-choice questions (40 marks).<br>Part B: short answers (40 marks).<br>Part C: one case study (20 marks).<br>Answer all questions. A calculator is allowed for practice. There is no automatic cut-off.</div>
+ ${!bridge()?'<p class="notice warn"><strong>Preview only.</strong> You can practise in this file. To send answers to your teacher, open the exam link your teacher shares.</p>':''}
+ <div class="fields">
+ ${field('name','type="text" maxlength="80" autocomplete="off"','Use the name your teacher knows.')}
+ ${field('group','type="text" maxlength="30" autocomplete="off"','For example: 5B.')}
+ ${field('studentNo','type="text" maxlength="40" autocomplete="off"','Use your school or course student number.')}
+ ${field('seat','type="text" maxlength="20" autocomplete="off"','Leave blank if you do not know it.')}
+ ${bridge()?field('accessCode','type="text" maxlength="24" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters"','Use the code provided by your teacher.'):''}
+ </div>
+ <p class="small">Your teacher receives the details above and your answers, except the class access code. ${canSave?'This browser saves draft answers, but it does not save your name, class or student number.':'This browser cannot save a draft.'} On a shared device, clear your draft when you finish.</p>
+ <div class="actions"><button type="button" class="secondary" data-act="clear">Clear draft</button>${button(progress()?'Go to questions':'Start Part A',0,'primary')}</div>`;
+}
+function diagram(){
+ return `<figure class="figure"><svg viewBox="0 0 435 116" role="img" aria-labelledby="force-alt"><title id="force-alt">The 10 kilogram sled is pulled 65 newtons to the right while 25 newtons of friction acts to the left.</title>
+ <rect x="166" y="41" width="102" height="39" rx="7" fill="#daefdf" stroke="#086b57" stroke-width="2"/>
+ <path d="M264 61h135m-10-8 10 8-10 8M169 61H52m10-8-10 8 10 8" stroke="#086b57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M40 87H412" stroke="#a7beb1" stroke-width="2"/>
+ <g font-family="system-ui,sans-serif" font-size="21" text-anchor="middle" fill="#123530" font-weight="700"><text x="98" y="37">25 N</text><text x="332" y="37">65 N</text><text x="217" y="68">10 kg</text></g></svg><figcaption>Side view. The arrows show the direction of each horizontal force.</figcaption></figure>`;
+}
+function question(){
+ const n=draft.at,q=items[n], next=n+1, a=!q.parts;
+ const mark=a?2:q.parts.reduce((s,p)=>s+p.m,0);
+ const top=`<div class="qtop"><p class="kicker">PART ${band(n)} · ${name(n)}</p><span class="badge">${q.id} · ${mark} marks</span></div>`;
+ const desc=a?`<div class="choices" role="group" aria-labelledby="focus-title">${q.o.map((s,i)=>{
+   const k='ABCD'[i];
+   return `<button type="button" class="option" data-opt="${k}" aria-pressed="${draft.values[q.id]===k}"><span class="letter">${k}</span><span>${E(s)}</span></button>`;
+ }).join('')}</div>`
+ :`<p class="prompt">${E(q.intro)}</p>${q.diagram?diagram():''}${q.parts.map(p=>`<div class="part"><label for="${p.id}">(${p.id.charAt(p.id.length-1)}) ${E(p.q)} <span class="badge">${p.m} marks</span></label><textarea id="${p.id}" data-answer="${p.id}" maxlength="2400" rows="3" placeholder="Type your answer here">${E(draft.values[p.id])}</textarea></div>`).join('')}`;
+ return [top,a?q.q:q.title,desc+`<div class="actions">${button(n?'Previous':'Student details',n-1)}${button(next===CHECK?'Check my paper':'Next question',next,'primary')}</div>`];
+}
+function check(){
+ const n=allKeys.length-progress();
+ const incomplete=items.map((it,i)=>({it,i})).filter(({it})=>!isComplete(it));
+ const ready=!!clean(who.name)&&!!clean(who.group)&&!!clean(who.studentNo)&&!!clean(who.accessCode);
+ return `<p class="prompt">${n?`You have ${n} blank answer ${n===1?'space':'spaces'}. You can go back before sending.`:'You have filled in all answer spaces. You can still review your answers.'}</p>
+ ${!bridge()?'<p class="notice warn"><strong>Preview only.</strong> No answers will be sent from this file.</p>':!ready?'<p class="notice warn">Fill in your name, class, student number and class access code on the Start page before you submit.</p>':''}
+ ${incomplete.length?`<ul class="check-list">${incomplete.map(({it,i})=>`<li><p><strong>${it.id}</strong> · Part ${band(i)}</p>${button('Go to '+it.id,i)}</li>`).join('')}</ul>`:''}
+ <p id="submit-status" class="status-msg${error?' error':''}" role="status">${E(busy?'Sending your paper… Keep this page open.':error)}</p>
+ <div class="actions">${button('Student details',-1)}<button type="button" class="primary" data-act="submit"${busy||!bridge()?' disabled':''}>${busy?'Sending…':'Submit paper'}</button></div>`;
+}
+function receipt(){
+ return `<p class="notice">${draft.earlier?'<strong>An earlier copy is already saved.</strong> Changes after the first submission were not sent.':'<strong>Your answers were saved.</strong> Your teacher will check them.'} Save the receipt number if you need to ask about your paper.</p><p class="receipt">${E(draft.receipt)}</p><div class="actions"><button type="button" class="secondary" data-act="clear">Clear this device</button></div>`;
+}
+function render(focus=false){
+ menu();
+ if(draft.receipt)$('#main').innerHTML=layout('PAPER RECEIVED','Thank you',receipt(),focus);
+ else if(draft.at===-1)$('#main').innerHTML=layout('BEFORE YOU START','Student details',form(),focus);
+ else if(draft.at===CHECK)$('#main').innerHTML=layout('FINAL CHECK','Check and submit',check(),focus);
+ else{
+  const [top,title,body]=question();
+  $('#main').innerHTML=layout(null,title,body,focus);
+  const h=$('#focus-title');
+  h.insertAdjacentHTML('beforebegin',top);
+ }
+ if(focus){
+  $('#focus-title').focus({preventScroll:true});
+  $('#main').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }
+}
+function go(i){
+ if(busy||draft.receipt||!Number.isInteger(i)||i< -1||i>CHECK)return;
+ draft.at=i;
+ error='';
+ if(matchMedia('(max-width: 820px)').matches) navOpen=false;
+ save();
+ render(true);
+}
+function confirmBox(title,text,accept,action){
+ const d=$('#confirm');
+ if(typeof d.showModal!=='function'){if(window.confirm(title+'\n\n'+text))action();return;}
+ dialogAction=action;
+ $('#modal').innerHTML=`<h2 id="model-title">${E(title)}</h2><p>${E(text)}</p><div class="modal-buttons"><button type="button" class="secondary" data-act="cancel">Cancel</button><button type="button" class="primary" data-act="confirm">${E(accept)}</button></div>`;
+ d.showModal();
+ $('[data-act="cancel"]').focus();
+}
+function fail(msg){
+ busy=false;error=msg;
+ lastSay(msg);
+ render();
+}
+function send(){
+ const token=id(), request=++serial;
+ const payload={version,id:token,student:{name:clean(who.name),group:clean(who.group),studentNo:clean(who.studentNo),seat:clean(who.seat)},accessCode:clean(who.accessCode).toUpperCase(),answers:{}};
+ allKeys.forEach(k=>payload.answers[k]=clean(draft.values[k]));
+ busy=true;error='';save();render();lastSay('Sending your paper.');
+ const watchdog=setTimeout(()=>{
+  if(request===serial&&!draft.receipt&&draft.id===token)fail('No receipt has arrived yet. Check the connection and try Submit paper again. The same paper will not be saved twice.');
+ },38000);
+ function received(result){
+   clearTimeout(watchdog);
+   if(draft.receipt||draft.id!==token||request!==serial)return;
+   if(!result||result.ok!==true||result.receipt!=='TCK-'+token){
+    fail(result?.message||'The paper could not be saved. Please try again or ask your teacher.'); return;
+   }
+   draft.receipt=result.receipt;draft.earlier=result.note==='earlier';draft.values={};who={name:'',group:'',studentNo:'',seat:'',accessCode:''};busy=false;error='';
+   save();lastSay('Paper received.');render(true);
+ }
+ function notConfirmed(){
+   clearTimeout(watchdog);
+   if(request===serial&&!draft.receipt&&draft.id===token)fail('We could not confirm that the paper was saved. Keep this page open and try again.');
+ }
+ try{
+  if(directEndpoint){
+   fetch(directEndpoint,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',
+    body:new URLSearchParams({packet:JSON.stringify(payload)})})
+   .then(response=>{if(!response.ok)throw new Error('Submission response'); return response.json();})
+   .then(received,notConfirmed);
+  }else{
+   google.script.run.withSuccessHandler(received).withFailureHandler(notConfirmed).submitExam(payload);
+  }
+ }catch{
+  clearTimeout(watchdog);
+  fail('This page cannot connect to the teacher’s exam. Reopen the exam link and try again.');
+ }
+}
+function submit(){
+ if(busy||draft.receipt||!bridge())return;
+ const missing=Object.keys(covers).find(k=>k!=='seat'&&!clean(who[k]));
+ if(missing){go(-1);const field=$('#'+missing);field.focus();field.setCustomValidity('Please fill in '+covers[missing].toLowerCase()+'.');field.reportValidity();return;}
+ const blank=allKeys.length-progress();
+ confirmBox('Submit your paper?',`${blank?`${blank} answer ${blank===1?'space is':'spaces are'} blank. `:''}Your teacher will receive your details and your answers. Wait for a receipt before closing the page.`,'Submit paper',send);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b||b.disabled)return;
+ if(b.dataset.go!==undefined){go(Number(b.dataset.go));return;}
+ if(b.dataset.opt&&!busy&&!draft.receipt&&draft.at>=0&&draft.at<20){
+  draft.values[items[draft.at].id]=b.dataset.opt;save();menu();
+  document.querySelectorAll('.option').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));return;
+ }
+ switch(b.dataset.act){
+  case 'submit': submit();break;
+  case 'cancel': dialogAction=null;$('#confirm').close();break;
+  case 'confirm': { const fn=dialogAction;dialogAction=null;$('#confirm').close();if(fn)fn();break; }
+  case 'clear': if(!busy)confirmBox('Clear this device?',draft.receipt?'This clears the receipt on this device. Your teacher still has the submitted paper.':'This clears your current answers and details from this device.','Clear',()=>{
+   draft=fresh();who={name:'',group:'',studentNo:'',seat:'',accessCode:''};error='';navOpen=false;++serial;save();render(true);
+  });break;
+ }
+});
+$('#confirm').addEventListener('cancel',()=>{dialogAction=null;});
+$('#main').addEventListener('input',e=>{
+ const el=e.target;
+ if(el.dataset.id&&Object.prototype.hasOwnProperty.call(covers,el.dataset.id)){
+  el.setCustomValidity(''); who[el.dataset.id]=el.value;
+ }else if(el.dataset.answer&&allKeys.includes(el.dataset.answer)){
+  const before=answered(el.dataset.answer);draft.values[el.dataset.answer]=el.value;save();
+  if(before!==answered(el.dataset.answer))menu();
+ }
+});
+render();
+</script>
+</body>
+</html>
